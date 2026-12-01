@@ -1,6 +1,7 @@
 ﻿#include <iostream>
 #include "DesignPattern.h"
 #include "CommandPattern.h"
+#include "StatePattern.h"
 #include <vector>
 
 namespace {
@@ -10,6 +11,13 @@ namespace {
 void init() {
 	designPatternList_.clear();
 	designPatternList_.push_back(new CommandPattern());
+	designPatternList_.push_back(new StatePattern());
+}
+
+void release() {
+	for (auto designPattern : designPatternList_) {
+		delete designPattern;
+	}
 }
 
 int main() {

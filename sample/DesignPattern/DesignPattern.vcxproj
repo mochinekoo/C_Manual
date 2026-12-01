@@ -140,10 +140,20 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="main.cpp" />
+    <ClCompile Include="PausedState.cpp" />
+    <ClCompile Include="PlayingState.cpp" />
+    <ClCompile Include="StoppedState.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="CommandPattern.h" />
+    <ClInclude Include="Context.h" />
     <ClInclude Include="DesignPattern.h" />
+    <ClInclude Include="ObserverPattern.h" />
+    <ClInclude Include="PausedState.h" />
+    <ClInclude Include="PlayingState.h" />
+    <ClInclude Include="State.h" />
+    <ClInclude Include="StatePattern.h" />
+    <ClInclude Include="StoppedState.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
