@@ -1,6 +1,7 @@
 ﻿#include <iostream>
 #include "DesignPattern.h"
 #include "CommandPattern.h"
+#include "ObserverPattern.h"
 #include "StatePattern.h"
 #include <vector>
 
@@ -11,6 +12,7 @@ namespace {
 void init() {
 	designPatternList_.clear();
 	designPatternList_.push_back(new CommandPattern());
+	designPatternList_.push_back(new ObserverPattern());
 	designPatternList_.push_back(new StatePattern());
 }
 
