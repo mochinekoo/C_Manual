@@ -1,8 +1,8 @@
 ﻿#include <iostream>
 #include "DesignPattern.h"
-#include "CommandPattern.h"
-#include "ObserverPattern.h"
-#include "StatePattern.h"
+#include "CommandPattern/CommandPattern.h"
+#include "ObserverPattern/ObserverPattern.h"
+#include "StatePattern/StatePattern.h"
 #include <vector>
 
 namespace {

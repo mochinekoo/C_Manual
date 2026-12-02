@@ -2,13 +2,13 @@
 <Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
     <ClCompile Include="main.cpp" />
-    <ClCompile Include="PausedState.cpp">
+    <ClCompile Include="StatePattern\StoppedState.cpp">
       <Filter>StatePattern</Filter>
     </ClCompile>
-    <ClCompile Include="PlayingState.cpp">
+    <ClCompile Include="StatePattern\PausedState.cpp">
       <Filter>StatePattern</Filter>
     </ClCompile>
-    <ClCompile Include="StoppedState.cpp">
+    <ClCompile Include="StatePattern\PlayingState.cpp">
       <Filter>StatePattern</Filter>
     </ClCompile>
   </ItemGroup>
@@ -24,29 +24,29 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="CommandPattern.h">
+    <ClInclude Include="DesignPattern.h" />
+    <ClInclude Include="CommandPattern\CommandPattern.h">
       <Filter>CommandPattern</Filter>
     </ClInclude>
-    <ClInclude Include="DesignPattern.h" />
-    <ClInclude Include="ObserverPattern.h">
+    <ClInclude Include="ObserverPattern\ObserverPattern.h">
       <Filter>ObserverParttern</Filter>
     </ClInclude>
-    <ClInclude Include="StatePattern.h">
+    <ClInclude Include="StatePattern\StatePattern.h">
       <Filter>StatePattern</Filter>
     </ClInclude>
-    <ClInclude Include="StoppedState.h">
+    <ClInclude Include="StatePattern\StoppedState.h">
       <Filter>StatePattern</Filter>
     </ClInclude>
-    <ClInclude Include="PlayingState.h">
+    <ClInclude Include="StatePattern\Context.h">
       <Filter>StatePattern</Filter>
     </ClInclude>
-    <ClInclude Include="PausedState.h">
+    <ClInclude Include="StatePattern\PausedState.h">
       <Filter>StatePattern</Filter>
     </ClInclude>
-    <ClInclude Include="State.h">
+    <ClInclude Include="StatePattern\PlayingState.h">
       <Filter>StatePattern</Filter>
     </ClInclude>
-    <ClInclude Include="Context.h">
+    <ClInclude Include="StatePattern\State.h">
       <Filter>StatePattern</Filter>
     </ClInclude>
   </ItemGroup>
